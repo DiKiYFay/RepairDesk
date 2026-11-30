@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+repairdesk.json
+repairdesk.json.tmp
+Звіти/
+Скріни/
+ІНСТРУКЦІЯ_ДЛЯ_КОМАНДИ.md
+Для_GitHub/

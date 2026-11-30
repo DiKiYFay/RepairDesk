@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RepairDesk.Core/RepairDesk.Core.csproj" />
+  <Project Path="RepairDesk/RepairDesk.csproj" />
+  <Project Path="RepairDesk.Tests/RepairDesk.Tests.csproj" />
+</Solution>
